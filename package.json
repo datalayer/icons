@@ -45,8 +45,8 @@
     "styled-components": "^6.3.12"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.10",
-    "@babel/plugin-transform-react-jsx": "^7.12.12",
+    "@babel/core": "^7.29.17",
+    "@babel/plugin-transform-react-jsx": "^7.29.17",
     "@primer/brand-primitives": "^0.51.0",
     "@primer/css": "^21.5.1",
     "@primer/primitives": "^10.7.0",
