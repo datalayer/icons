@@ -774,7 +774,7 @@ async function main(package) {
   const esmPackageJson = {
     type: "module",
     sideEffects: false,
-    peerDependencies: { react: "^19.0.0" },
+    peerDependencies: { react: "*" },
   };
 
   console.log(`Building ${package} package...`);

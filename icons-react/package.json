@@ -179,7 +179,7 @@
     "@primer/octicons-react": "^19.0.0",
     "@primer/react": "^37.31.0",
     "html-to-image": "^1.9.0",
-    "react": "^19.0.0"
+    "react": "^18.3.1 || ^19.0.0"
   },
   "peerDependenciesMeta": {
     "@datalayer/primer-addons": {
