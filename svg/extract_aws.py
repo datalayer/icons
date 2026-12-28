@@ -58,6 +58,8 @@ TOP = (
     "aws-aws-compute-optimizer",
     "aws-amazon-sagemaker-ai",
     "aws-group-aws-cloud-logo",
+    "aws-amazon-api-gateway",
+    "aws-aws-cloudtrail",
 )
 
 #: Sizes in order of preference, the largest first.

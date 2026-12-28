@@ -24,7 +24,7 @@ We are looking to connect with existing data developers community, like the [Jup
 
 ## AWS icons
 
-The `aws` set carries 20 of the [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/): the services Datalayer's agents run on and watch, and AWS's own mark.
+The `aws` set carries 22 of the [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/): the services Datalayer's agents run on and watch, and AWS's own mark.
 
 | Icon | |
 |---|---|
@@ -48,12 +48,14 @@ The `aws` set carries 20 of the [AWS Architecture Icons](https://aws.amazon.com/
 | `AwsAwsComputeOptimizerIcon` | AWS Compute Optimizer |
 | `AwsAmazonSagemakerAiIcon` | Amazon SageMaker AI |
 | `AwsGroupAwsCloudLogoIcon` | the AWS Cloud logo |
+| `AwsAmazonApiGatewayIcon` | Amazon API Gateway |
+| `AwsAwsCloudtrailIcon` | AWS CloudTrail |
 
 ```typescript
 import { AwsAmazonBedrockAgentcoreIcon } from "@datalayer/icons-react/aws";
 ```
 
-Every other icon of AWS's package (788 more: services, resources, categories, groups) is kept in `svg/aws2`, in the repository and out of the package. To build one into the package, add its name to `TOP` in `svg/extract_aws.py`, download and unzip AWS's icon package, run `python svg/extract_aws.py <unzipped folder>`, then `npm run build:lib`.
+Every other icon of AWS's package (786 more: services, resources, categories, groups) is kept in `svg/aws2`, in the repository and out of the package. To build one into the package, add its name to `TOP` in `svg/extract_aws.py`, download and unzip AWS's icon package, run `python svg/extract_aws.py <unzipped folder>`, then `npm run build:lib`.
 
 AWS allows these icons for architecture diagrams and materials such as whitepapers, presentations, data sheets and posters; read [their page](https://aws.amazon.com/architecture/icons/) for what is allowed.
 
